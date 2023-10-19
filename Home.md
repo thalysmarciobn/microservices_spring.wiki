@@ -11,9 +11,16 @@ http://service/swagger-ui/index.html
 - Identity: 8081
 
 ### Serviços
+- Config Server
+    - Config Server
+- Discovery
+    - Eureka Server
+    - Config Client
 - Identity
-  - Banco de Dados
-    - PostgreSQL
+    - Eureka Client
+    - Config Client
+    - Banco de Dados: PostgreSQL
 - Scheduler
-  - Banco de Dados
-    - MySQL
+    - Eureka Client
+    - Config Client
+    - Banco de Dados: MySQL
