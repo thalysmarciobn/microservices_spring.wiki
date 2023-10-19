@@ -1,1 +1,8 @@
-Welcome to the microservices_spring wiki!
+## Configurações
+
+### Portas
+
+- Config: 8888
+- Discovery: 8761
+- Gateway: 8080
+- Identity: 8081
