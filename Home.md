@@ -9,3 +9,8 @@ http://service/swagger-ui/index.html
 - Discovery: 8761
 - Gateway: 8080
 - Identity: 8081
+
+### Serviços
+- Identity
+-- Banco de Dados
+--- PostgreSQL
