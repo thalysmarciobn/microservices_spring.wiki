@@ -12,5 +12,8 @@ http://service/swagger-ui/index.html
 
 ### Serviços
 - Identity
--- Banco de Dados
---- PostgreSQL
+  - Banco de Dados
+    - PostgreSQL
+- Scheduler
+  - Banco de Dados
+    - MySQL
