@@ -1,5 +1,8 @@
 ## Configurações
 
+### Swagger
+http://service/swagger-ui/index.html
+
 ### Portas
 
 - Config: 8888
