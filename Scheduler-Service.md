@@ -1,7 +1,7 @@
 # Quartz
+
 ## Query
-```
-# Query
+
 ```
 DROP TABLE IF EXISTS QRTZ_FIRED_TRIGGERS;
 
